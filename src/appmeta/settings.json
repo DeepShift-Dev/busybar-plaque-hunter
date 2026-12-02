@@ -1,0 +1,50 @@
+{
+  "format_version": 1,
+  "version": 7,
+  "fields": {
+    "names": {
+      "type": "string",
+      "label": "Children's names",
+      "description": "Up to four names, separated by commas, such as Juno, Rafi. Each gets their own critters and stickers; empty means one for everyone.",
+      "max_length": 60,
+      "default": ""
+    },
+    "weekstart": {
+      "type": "enum",
+      "label": "Week starts on",
+      "description": "The first day of the sticker chart's week. Each week starts a fresh chart.",
+      "default": "mon",
+      "options": [
+        { "value": "mon", "label": "Mon" },
+        { "value": "sun", "label": "Sun" }
+      ]
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "A tick to get ready, a chime for each part of the mouth, a pop for each critter chased out, a cheer at the end, and a soft note for a turn of the wheel with nothing to do.",
+      "default": true
+    },
+    "song": {
+      "type": "enum",
+      "label": "Song",
+      "description": "Hunt: a driving chase tune to brush along to, from the first chime to the last. Calm: a gentle skipping tune. Off: only the chimes and pops. Sounds off silences it too.",
+      "default": "hunt",
+      "options": [
+        { "value": "hunt", "label": "Hunt" },
+        { "value": "calm", "label": "Calm" },
+        { "value": "off", "label": "Off" }
+      ]
+    },
+    "tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        { "value": "once", "label": "Once" },
+        { "value": "always", "label": "Always" }
+      ]
+    }
+  }
+}

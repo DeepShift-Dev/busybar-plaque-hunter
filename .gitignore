@@ -1,0 +1,33 @@
+node_modules
+dist
+*.log
+
+# Yarn 2+ install state, rebuilt on every install
+.yarn/install-state.gz
+
+# Vite reads these, and they tend to hold secrets
+.env
+.env.*
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.sw?
+
+# Kept out of the public repository by BUSY Bar Emulator
+.busy/
+submission/
+._*
+Thumbs.db
+desktop.ini
+
+# Working notes and the spec's mock-ups (the mock-up tool reads a locally installed emulator's fonts)
+NOTES.md
+SPEC.md
+mockups/
+tools/mockups.py
+tools/germ_mockups.py
+tools/__pycache__/
+notes/
