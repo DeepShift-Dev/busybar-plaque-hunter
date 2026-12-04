@@ -3,7 +3,7 @@
 **Two minutes, four parts, sixteen critters.** Plaque Hunter is a tooth-brushing guide for children on the
 [BUSY Bar](https://busy.app). A little mouth shows the part to brush, lit up, with a toothbrush scrubbing it, and
 little germ critters hide on its teeth. Brushing chases them out: each one scurries ahead of the brush, wobbles when
-it is cornered, hops over the brush, and pops in a ring of foam, to a driving hunt tune written for the app. The last
+it is cornered, hops over the brush, and pops in a ring of foam, to a driving hunt tune made for the app. The last
 two in each part hide in the back teeth, so the molars get brushed too, and the brushing's last critter is a boss
 that holds out to the end. Every child keeps the critters they chased in their Germ Log, a collection of 48 that grows
 over the days with a rare one now and then, earns a hunter rank, and gets a sun or moon sticker on the family's chart.
@@ -249,7 +249,7 @@ python3 tools/make_sounds.py    # the tick, the chimes, the pop, the cheer, the 
 python3 tools/make_widths.py    # src/widths.ts, from the device library's font map
 ```
 
-`tools/make_sounds.py` computes every sound note by note, and both songs are written for the app. The hunt is a
+`tools/make_sounds.py` computes every sound note by note, and both songs are made for the app. The hunt is a
 driving chase in A minor: a galloping bass, a punchy lead, kick, snare and hats, and a tom fill into each phrase. The
 calm one is a skipping jig in 6/8: a bright mallet melody over an oom-pah-pah of plucked bass and soft chords, with a
 shaker like a brush on the skips.
